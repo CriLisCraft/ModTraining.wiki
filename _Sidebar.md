@@ -1,1 +1,1 @@
-[[my internal link|internal-ref]]
+[[Announer|Announcer]]
