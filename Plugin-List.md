@@ -17,3 +17,5 @@
 **[[CommandBook|CommandBook]]**
 
 **[[CommandSpy|CommandSpy]]**
+
+**[[CostRepair|CostRepair]]**
