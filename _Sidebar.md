@@ -1,3 +1,5 @@
 **[[Main Page|https://github.com/CriLisCraft/ModTraining/wiki/]]**
 
-**[[Plugin List|Plugin List]]**
+**[[Plugin List]]**
+
+**[[Training]]**
