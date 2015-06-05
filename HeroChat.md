@@ -16,9 +16,9 @@ HeroChat manages our chat, format, colors and channels.
 The character in the square brackets is the channel alias.
 
 ## Commands
-* **/ch <alias>** - Change your active chat channel.
-* **/join <alias>** - Join a channel.
-* **/leave <alias>** - Leave a channel.
+* **/ch (alias)** - Change your active chat channel.
+* **/join (alias)** - Join a channel.
+* **/leave (alias)** - Leave a channel.
 * **/ch who** - Shows who is in your active channel.
-* **/ignore <player>** - Ignore a player.
-* **/<alias> <message...>** - Quick message, Send a message to the specified channel.
+* **/ignore (player)** - Ignore a player.
+* **/(alias) (message...)** - Quick message, Send a message to the specified channel.
