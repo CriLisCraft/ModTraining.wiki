@@ -7,3 +7,5 @@
 **[[boosCooldowns|boosCooldowns]]**
 
 **[[BukkitRFL|BukkitRFL]]**
+
+**[[ChestShop|ChestShop]]**
