@@ -1,6 +1,6 @@
 # List of plugins
 
-**[[Announer]]**
+**[[Announcer]]**
 
 **[[AsyncWorldEdit]]**
 
