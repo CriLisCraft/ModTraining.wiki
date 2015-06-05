@@ -43,3 +43,5 @@
 **[[HeroChat]]**
 
 **[[HomeSpawnPlus]]**
+
+**[[Honeypot]]**
