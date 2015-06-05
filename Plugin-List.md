@@ -45,3 +45,5 @@
 **[[HomeSpawnPlus]]**
 
 **[[Honeypot]]**
+
+**[[KeepItems]]**
