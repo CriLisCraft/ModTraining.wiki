@@ -1,7 +1,7 @@
 # Announcer
 Announcer handles all of the announcements on the server.
 
-# Permissions
+## Permissions
 Admins can use this plugin.
 
 ## Commands
