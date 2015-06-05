@@ -15,3 +15,5 @@
 **[[Citizens|Citizens]]**
 
 **[[CommandBook|CommandBook]]**
+
+**[[CommandSpy|CommandSpy]]**
