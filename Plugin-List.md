@@ -39,3 +39,5 @@
 **[[FlashlightPlus]]**
 
 **[[GriefNotice]]**
+
+**[[HeroChat]]**
