@@ -1,23 +1,23 @@
 # List of plugins
 
-**[[Announer|Announcer]]**
+**[[Announer]]**
 
-**[[AsyncWorldEdit|AsyncWorldEdit]]**
+**[[AsyncWorldEdit]]**
 
-**[[BetterAlias|BetterAlias]]**
+**[[BetterAlias]]**
 
-**[[boosCooldowns|boosCooldowns]]**
+**[[boosCooldowns]]**
 
-**[[BukkitRFL|BukkitRFL]]**
+**[[BukkitRFL]]**
 
-**[[ChestShop|ChestShop]]**
+**[[ChestShop]]**
 
-**[[Citizens|Citizens]]**
+**[[Citizens]]**
 
-**[[CommandBook|CommandBook]]**
+**[[CommandBook]]**
 
-**[[CommandSpy|CommandSpy]]**
+**[[CommandSpy]]**
 
-**[[CostRepair|CostRepair]]**
+**[[CostRepair]]**
 
 **[[Courier]]**
