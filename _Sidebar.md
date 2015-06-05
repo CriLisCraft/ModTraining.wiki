@@ -11,3 +11,5 @@
 **[[ChestShop|ChestShop]]**
 
 **[[Citizens|Citizens]]**
+
+**[[CommandBook|CommandBook]]**
