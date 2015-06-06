@@ -65,3 +65,5 @@
 **[[PermissionsEx]]**
 
 **[[PlayerData]]**
+
+**[[PluginReloader]]**
