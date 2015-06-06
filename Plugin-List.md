@@ -55,3 +55,5 @@
 **[[mcMMO]]**
 
 **[[MineResetLite]]**
+
+**[[MobHunting]]**
