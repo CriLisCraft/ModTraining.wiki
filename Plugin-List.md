@@ -95,3 +95,5 @@
 **[[WelcomeNewPlayers]]**
 
 **[[WorldBorder]]**
+
+**[[WorldEdit]]**
