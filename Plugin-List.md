@@ -91,3 +91,5 @@
 **[[VirtualPack]]**
 
 **[[Votifier]]**
+
+**[[WelcomeNewPlayers]]**
