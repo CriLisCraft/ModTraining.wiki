@@ -97,3 +97,5 @@
 **[[WorldBorder]]**
 
 **[[WorldEdit]]**
+
+**[[WorldGuard]]**
