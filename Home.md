@@ -3,7 +3,7 @@ This is the documentation for mod training on the CriLis Craft Survival Server.
 
 ###Changes
 > 15-6-10
-> * [Update: [[CriLisCraftRankUtils]]] Added /rank year [player]
+> * [Update: [[CriLisCraftRankUtils]]] Updated the Commands section.
 > * [New] [[MultiFireWorks]]
 > * [New] [[CriLisCraft]]
 > * [New] [[CriLisPoints]]
