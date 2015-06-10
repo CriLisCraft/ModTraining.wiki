@@ -2,6 +2,10 @@
 This is the documentation for mod training on the CriLis Craft Survival Server.
 
 ###Changes
+> 15-6-10
+> * [New] [[CriLisCraft]]
+> * [New] [[CriLisPoints]]
+
 > 15-6-9
 > * [New] [[CriLisCraftRankUtils]]
 > * [Update: [[Procedures]]] Rank Up Procedure.
