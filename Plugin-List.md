@@ -64,6 +64,8 @@
 
 **[[MobHunting]]**
 
+**[[MultiFireWorks]]**
+
 **[[Multiverse]]**
 
 **[[OpenInv]]**
