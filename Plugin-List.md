@@ -26,6 +26,10 @@
 
 **[[CraftConomy]]**
 
+**[[CriLisCraft]]**
+
+**[[CriLisPoints]]**
+
 **[[CriLisCraftRankUtils]]**
 
 **[[cTablist]]**
