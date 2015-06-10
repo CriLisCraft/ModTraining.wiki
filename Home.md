@@ -3,6 +3,7 @@ This is the documentation for mod training on the CriLis Craft Survival Server.
 
 ###Changes
 > 15-6-10
+> * [New] [[MultiFireWorks]]
 > * [New] [[CriLisCraft]]
 > * [New] [[CriLisPoints]]
 
