@@ -26,6 +26,8 @@
 
 **[[CraftConomy]]**
 
+**[[CriLisCraftRankUtils]]**
+
 **[[cTablist]]**
 
 **[[EchoPet]]**
