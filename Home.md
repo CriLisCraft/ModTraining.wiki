@@ -2,6 +2,9 @@
 This is the documentation for mod training on the CriLis Craft Survival Server.
 
 ###Changes
+> 15-6-11
+> * [New] [[CrateReloaded]]
+
 > 15-6-10
 > * [Update: [[CriLisCraftRankUtils]]] Updated the Commands section.
 > * [New] [[MultiFireWorks]]
