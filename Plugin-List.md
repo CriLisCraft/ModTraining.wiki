@@ -26,6 +26,8 @@
 
 **[[CraftConomy]]**
 
+**[[CrateReloaded]]**
+
 **[[CriLisCraft]]**
 
 **[[CriLisPoints]]**
