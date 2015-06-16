@@ -4,6 +4,7 @@ This is the documentation for mod training on the CriLis Craft Survival Server.
 ###Changes
 > 15-6-15
 > * [Removed] DisguiseCraft
+
 > 15-6-13
 > * [New] [[DisguiseCraft]]
 
