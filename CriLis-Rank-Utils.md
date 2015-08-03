@@ -2,4 +2,4 @@
 This plugin manages all of our promotion and demotion
 
 ## Commands
-* **/rank up <player>** - Promotes a player.
+* **/rank up [player]** - Promotes a player.
