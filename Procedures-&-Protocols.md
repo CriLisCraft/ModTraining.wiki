@@ -8,3 +8,9 @@ This is where you learn how to handle specific situations.
 ## Ban protocols
 
 ## Player rank ups
+
+## Arguing Players
+
+## Demotions
+
+## Incident reports
