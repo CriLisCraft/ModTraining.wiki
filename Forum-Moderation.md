@@ -1,1 +1,3 @@
-![](//player.vimeo.com/video/14234737?title=0&byline=0&portrait=0)
+Please watch the following.
+
+<video src="player.vimeo.com/video/14234737" width="320" height="200" controls preload></video>
