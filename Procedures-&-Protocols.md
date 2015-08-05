@@ -34,7 +34,7 @@ You must include the following. Make sure to include the prism info in the scree
 
 * **/gban HackYourServer1 Hacking (Fly, Spider) ss avail**
 
-## Homosexual/Racial/Sexual Slurs Against Players
+### Homosexual/Racial/Sexual Slurs Against Players
 You must include the following. Make sure to include the prism info in the screenshot
 * A Screenshot
 
