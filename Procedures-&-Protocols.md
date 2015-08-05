@@ -44,6 +44,13 @@ You must include the following. Make sure to include the prism info in the scree
 * **/gban HackYourServer1 [type of slur] slurs against players, ss avail**
 
 ## Player rank ups
+When you are going to promote a player, you must check the following.
+
+* The users playtime.
+* Make sure they have been following the rules.
+* Make sure they are not on the bad players list (http://criliscraft.noip.me/index.php?threads/bad-players-list.70/)
+
+You must follow them in vanish then you can promote them with **/promote**
 
 ## Arguing Players
 
