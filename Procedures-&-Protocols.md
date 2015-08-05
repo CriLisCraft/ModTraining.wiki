@@ -32,7 +32,7 @@ You must include the following. Make sure to include the prism info in the scree
 * A Screenshot
 * A type of hack
 
-* **/gban HackYourServer1 Hacking (Fly, Spider) ss avail
+* **/gban HackYourServer1 Hacking (Fly, Spider) ss avail**
 
 ## Homosexual/Racial/Sexual Slurs Against Players
 You must include the following. Make sure to include the prism info in the screenshot
