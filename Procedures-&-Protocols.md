@@ -3,7 +3,10 @@ This is where you learn how to handle specific situations.
 
 ## Teleporting to players
 
+When Teleporting to a player, You must vanish first, Teleport to the player via /tp (player), and then unvanish to help them.
 ## When a new player joins.
+
+Once a new player joins the server you must follow them, so follow the "Teleporting to a player" Protocol, However stay vanished and follow the player, watching what they do. If you feel confident that the player will behave after 10 minutes, you can go back and do whatever you were doing.
 
 ## Ban Protocol
 There is a certain protocol you must follow when banning someone.
