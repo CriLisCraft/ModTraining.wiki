@@ -5,7 +5,40 @@ This is where you learn how to handle specific situations.
 
 ## When a new player joins.
 
-## Ban protocols
+## Ban Protocol
+There is a certain protocol you must follow when banning someone.
+
+Please also read the following, http://wiki.mcbans.com/display/MCBAN/Global+Ban+Rules
+
+### Griefing
+You must include the following. Make sure to include the prism info in the screenshot
+* A Prism verification
+* A Screenshot
+
+Optionally you can include
+* Mod witnessed
+
+* **/gban HackYourServer1 Griefing, Prism veri, ss avail**
+
+### Theft
+You must include the following. Make sure to include the prism info in the screenshot
+* A Prism verification
+* A Screenshot
+
+* **/gban HackYourServer1 Theft, Prism veri, ss avail**
+
+### Hacking
+You must include the following. Make sure to include the prism info in the screenshot
+* A Screenshot
+* A type of hack
+
+* **/gban HackYourServer1 Hacking (Fly, Spider) ss avail
+
+## Homosexual/Racial/Sexual Slurs Against Players
+You must include the following. Make sure to include the prism info in the screenshot
+* A Screenshot
+
+* **/gban HackYourServer1 <type of slur> slurs against players, ss avail**
 
 ## Player rank ups
 
