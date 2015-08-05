@@ -38,7 +38,7 @@ You must include the following. Make sure to include the prism info in the scree
 You must include the following. Make sure to include the prism info in the screenshot
 * A Screenshot
 
-* **/gban HackYourServer1 <type of slur> slurs against players, ss avail**
+* **/gban HackYourServer1 [type of slur] slurs against players, ss avail**
 
 ## Player rank ups
 
