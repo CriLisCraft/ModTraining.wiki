@@ -13,6 +13,8 @@ There is a certain protocol you must follow when banning someone.
 
 Please also read the following, http://wiki.mcbans.com/display/MCBAN/Global+Ban+Rules
 
+For all global bans, Please upload your proof to the following. http://staff.criliscraft.cf/#ban
+
 ### Griefing
 You must include the following. Make sure to include the prism info in the screenshot
 * A Prism verification
