@@ -55,5 +55,7 @@ You must follow them in vanish then you can promote them with **/promote**
 ## Arguing Players
 
 ## Demotions
+Demotions are a form of punishment for higher ranked players (Veteran+).  When demoting a player make sure to warn them of what they have done wrong then demote them.  Notify a CriLis Mod of your action and we will handle the rest.
 
 ## Incident reports
+When a player reports something to you, You must first vanish then teleport to the player, Then you may unvanish.  Then you can talk to the player in local chat or in a PM.  Take the appropriate actions to resolve the incident then carry on with your day. 
