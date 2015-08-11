@@ -53,6 +53,7 @@ When you are going to promote a player, you must check the following.
 You must follow them in vanish then you can promote them with **/promote**
 
 ## Arguing Players
+When a player is arguing, Make sure to do your best to calm them down.  NO MATTER WHAT You may not get mad at the player, You have to stay calm and not abuse power.  The only time you should kick/ban/demote them is if they break a rule.  USE COMMON SENSE!
 
 ## Demotions
 Demotions are a form of punishment for higher ranked players (Veteran+).  When demoting a player make sure to warn them of what they have done wrong then demote them.  Notify a CriLis Mod of your action and we will handle the rest.
