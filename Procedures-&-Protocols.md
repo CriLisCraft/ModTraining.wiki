@@ -17,6 +17,7 @@ Please also read the following, http://wiki.mcbans.com/display/MCBAN/Global+Ban+
 You must include the following. Make sure to include the prism info in the screenshot
 * A Prism verification
 * A Screenshot
+* The player HAS to have broken at least 3 blocks for it to be valid.
 
 Optionally you can include
 * Mod witnessed
