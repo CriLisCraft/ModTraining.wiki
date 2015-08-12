@@ -1,6 +1,4 @@
 # CriLis Craft Mod Training
-This is the documentation for mod training on the CriLis Craft Survival Server.
+This is the documentation for mod training on the CriLis Craft Survival 
 
-###Changes
-> 15-8-3
-> * Updated the whole thing
+View the change log here http://staff.criliscraft.cf/index.php#modtrain
