@@ -6,6 +6,7 @@ HomeSpawnPlus manages all of our spawns, and homes.
 * **/sethome [name]** - Set a home.
 * **/homedelete [name]** - Delete a home.
 * **/homelist [world]** - List all homes
+* **/homelistother [player]** - List all of a players homes
 * **/homeo [player] [world]** - Go to a players home.
 * **/sho [player] [name]** Set a players home.
 
